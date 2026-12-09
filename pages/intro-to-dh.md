@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Introduction to digital scholarship"
+title: "Introduction"
 permalink: /guides
 nav_order: 1
 ---
